@@ -100,6 +100,6 @@
 
 ![Zulu](images/Zulu.avif)
 
-The **International Radiotelephony Spelling Alphabet**, more commonly known as the **[NATO phonetic alphabet](images/https://en.wikipedia.org/wiki/NATO_phonetic_alphabet)**, is an internationally recognized set of names for the letters of the [Latin alphabet](images/https://en.wikipedia.org/wiki/ISO_basic_Latin_alphabet). It is commonly used in [radio](images/https://en.wikipedia.org/wiki/Radio) communication, or anytime the usual names of the letters are likely to be misheard. It was defined in 1955–1956 by the [International Civil Aviation Organization](images/https://en.wikipedia.org/wiki/International_Civil_Aviation_Organization) (ICAO).
+The **International Radiotelephony Spelling Alphabet**, more commonly known as the **[NATO phonetic alphabet](https://en.wikipedia.org/wiki/NATO_phonetic_alphabet)**, is an internationally recognized set of names for the letters of the [Latin alphabet](https://en.wikipedia.org/wiki/ISO_basic_Latin_alphabet). It is commonly used in spoken communication anytime the usual names of the letters are likely to be misheard. It was defined in 1955–1956 by the [International Civil Aviation Organization](https://en.wikipedia.org/wiki/International_Civil_Aviation_Organization) (ICAO).
 
 [![cc by nc sa](images/by_nc_sa.svg)](LICENSE.md)
